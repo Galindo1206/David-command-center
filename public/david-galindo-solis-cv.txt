@@ -1,0 +1,18 @@
+David Galindo Solis
+Full Stack Developer
+Location: Lima, Peru
+Email: davidsolis12062001@gmail.com
+GitHub: https://github.com/Galindo1206
+LinkedIn: https://www.linkedin.com/in/david-galindo-solis-4b93392b8
+
+Profile
+Full Stack Developer with 2+ years of freelance experience building web and mobile solutions for real businesses.
+Specialized in Laravel, PHP, React, Flutter, REST APIs, MySQL, and VPS Linux deployment.
+
+Main Stack
+Laravel, PHP, React, TypeScript, Tailwind CSS, Flutter, Dart, MySQL, REST APIs, Git, GitHub, VPS Linux.
+
+Experience
+KunanFarma - Full Stack Software Developer
+Freelance Developer - 2+ years
+Hotel Management System - Software Developer
